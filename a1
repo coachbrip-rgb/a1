@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang=“en”>
+<head>
+<meta charset=“utf-8”>
+<titleBri Powell MBA Resume</title>
+
+    <style>
+        body {
+            background-color: tan;
+            color: navy;
+            font-family: "Times New Roman", Times, serif;
+        }
+    </style>
+</head>
+<body>
+<h1>Bri Powell MBA<h1>
+
+<p>bpowel10@depaul.edu</p>
+<p>555-555-5555</p>
+<p>Languages: Spanish</p>
+
+<h2>Summary</h2>
+<p>To gain a job I am passionate technologist focused on using data analytics to tell a story of success. In the future I see myself working for a company focused on uplifting their customers in the solutions they provide. Multi-displinary technologist with C-Suite Executive communication skills implemented through user centered design.</p>
+<h2>Education</h2>
+<h3>DePaul University</h3>
+<li>MA in Animation</li>
+<li>Sept 25 - Jun 27</li>
+<h3>Elon University</h3>
+<li>BSBA in Business Analytics</li>
+<li>Aug 14 - Aug 18</li>
+
+<h2>Work Experience</h2>
+<h3>Technology Consultant</h3>
+<ul>
+<li>Feb 2022 - Present<li>
+<li>Designed user centered processes for sales onboarding and quantiative research on customer profiles.</li>
+<li>Led a team of three Data Scientists on the evolution of different reserach projects for global industries.</li>
+</ul>
+<h3>Hennessy Fellow</h3>
+<ul>
+<li>Jan 2020 - Jan 2022</li>
+<li>Developed strategic action plans with research backed execution and implemented project management milestones using KPIs to track progress for scaled quarterly/annual goals.</li>
+<li>Delegated responsibilities for a team of five MBA's to present on a customer profile and target strategy to high level C-Suite Executives.</li>
+</ul>
+
+<h2>Computer Skills</h2>
+<ul>
+<li>Working Knowledge of HTML</li>
+<li>Microsoft Azure</li>
+<li>Etherium</li>
+<li>Solidarity/Remix</li>
+<li>R</li>
+<li>SAS<li>
+
+</ul>
+
+</body>
+</html>
+
