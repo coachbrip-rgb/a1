@@ -6,7 +6,7 @@
 
     <style>
         body {
-            background-color: light tan;
+            background-color: light blue;
             color: navy;
             font-family: "Times New Roman", Times, serif;
         }
