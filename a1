@@ -6,7 +6,7 @@
 
     <style>
         body {
-            background-color: tan;
+            background-color: light tan;
             color: navy;
             font-family: "Times New Roman", Times, serif;
         }
@@ -24,15 +24,15 @@
 <h2>Education</h2>
 <h3>DePaul University</h3>
 <li>MA in Animation</li>
-<li>Sept 25 - Jun 27</li>
+<li>Sept 2025 - Jun 2027</li>
 <h3>Elon University</h3>
 <li>BSBA in Business Analytics</li>
-<li>Aug 14 - Aug 18</li>
+<li>Aug 2014 - Aug 2018</li>
 
 <h2>Work Experience</h2>
 <h3>Technology Consultant</h3>
 <ul>
-<li>Feb 2022 - Present<li>
+<li>Feb 2022 - Present</li>
 <li>Designed user centered processes for sales onboarding and quantiative research on customer profiles.</li>
 <li>Led a team of three Data Scientists on the evolution of different reserach projects for global industries.</li>
 </ul>
@@ -49,8 +49,8 @@
 <li>Microsoft Azure</li>
 <li>Etherium</li>
 <li>Solidarity/Remix</li>
-<li>R</li>
-<li>SAS<li>
+<li>SAS Programing Language</li>
+<li>R Programming Language</li>
 
 </ul>
 
